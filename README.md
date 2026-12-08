@@ -23,6 +23,17 @@ ZASADY
 - Po rundzie możesz powtórzyć błędy w trybie nauki.
 - Klawisze 1–4 wybierają odpowiedź, Enter przechodzi dalej.
 
+ODZNAKI I ANIMACJE
+- Brązowy odkrywca: co najmniej 50% poprawnych odpowiedzi.
+- Srebrny tropiciel: co najmniej 70% poprawnych odpowiedzi.
+- Złoty znawca: co najmniej 90% poprawnych odpowiedzi.
+- Mistrz znaków: komplet poprawnych odpowiedzi.
+- Nagrody zależą od dokładnej poprawności, a nie od zaokrąglonego procentu.
+- Seria poprawnych odpowiedzi jest pokazywana podczas rundy i w podsumowaniu.
+- Animacje nie blokują następnego pytania ani nie zmieniają punktacji.
+- Ustawienie systemowe „ogranicz ruch” wyłącza efekty cząsteczkowe i ruch.
+- Odznaki zapisują się z wynikami; kolekcja pełnych rund nie obejmuje powtórek.
+
 WYNIKI I DANE
 Ostatnie 100 ukończonych rund przechowuje localStorage przeglądarki.
 Wyniki są lokalne dla przeglądarki i adresu aplikacji.

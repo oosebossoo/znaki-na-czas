@@ -153,6 +153,10 @@ test('Test: szybsza poprawna odpowiedź daje więcej punktów, błąd i upływ c
   assert.equal(record.answers[3].points, 0);
   assert.equal(record.answers[3].elapsed, 15000);
   assert.equal(record.answers[3].timedOut, true);
+  assert.equal(record.bestStreak, 6);
+  assert.equal(record.rewardId, 'silver');
+  assert.equal(await page.locator('.reward-card').getAttribute('data-reward'), 'silver');
+  assert.ok(await page.locator('.result-actions').evaluate(el => el.previousElementSibling.classList.contains('reward-card')), 'Następny krok znajduje się zaraz pod nagrodą');
   assert.equal(record.score, record.correct * 100 + record.bonus);
   for (const answer of record.answers) {
     const expected = answer.correct ? 100 + Math.round(100 * (1 - answer.elapsed / 15000)) : 0;
@@ -164,6 +168,8 @@ test('Test: szybsza poprawna odpowiedź daje więcej punktów, błąd i upływ c
   await page.locator('[data-view="records"]').click();
   assert.equal(await page.locator('tbody tr').count(), 1);
   assert.match(await page.locator('tbody').innerText(), /8\/10/);
+  assert.match(await page.locator('.record-reward').innerText(), /Srebrny tropiciel/);
+  assert.equal(await page.locator('.reward-step.earned').count(), 2);
 });
 
 test('Nauka bez limitu czasu, kategoria i powtórka wyłącznie błędnych znaków', async () => {
@@ -202,6 +208,10 @@ test('Nauka bez limitu czasu, kategoria i powtórka wyłącznie błędnych znak�
   assert.equal(record.retry, true);
   assert.equal(record.mode, 'learn');
   assert.equal(record.score, 200);
+  assert.equal(record.rewardId, 'master');
+  assert.match(await page.locator('.reward-eyebrow').innerText(), /Powtórka błędów/);
+  await page.locator('[data-view="records"]').click();
+  assert.equal(await page.locator('.reward-step.earned').count(), 2, 'Krótka powtórka nie odblokowuje wyższych odznak kolekcji');
 });
 
 test('Wszystkie pytania w wybranej kategorii: bez powtórzeń, poprawna liczba pytań', async () => {
@@ -281,4 +291,84 @@ test('Brak możliwości zapisu lokalnego nie blokuje quizu', async () => {
   await blockedPage.locator('#start-quiz').click();
   assert.equal(await blockedPage.locator('.answer').count(), 4);
   await context.close();
+});
+
+test('Poprawne odpowiedzi animują punkty, mistrz dostaje konfetti, efekty nie blokują gry', async () => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.locator('[data-count="10"]').click();
+  await freezeTime();
+  await page.locator('#hero-start').click();
+  const timerOrder = await page.locator('.question-panel').evaluate(panel => Array.from(panel.children).map(el => el.className));
+  assert.ok(timerOrder.indexOf('timer-row') < timerOrder.indexOf('answers'));
+  await page.clock.runFor(32);
+  for (let i = 0; i < 10; i++) {
+    await selectCorrect();
+    assert.equal(await page.locator('.answer-celebration').count(), 1);
+    assert.equal(await page.locator('.answer-particle').count(), 12);
+    assert.equal(await page.locator('.answer-celebration').evaluate(el => getComputedStyle(el).pointerEvents), 'none');
+    assert.match(await page.locator('#live-streak').innerText(), new RegExp(`${i + 1} z rzędu`));
+    assert.equal(await page.locator('#next-question').isEnabled(), true);
+    // Odpowiedź i nagroda nie narzucają oczekiwania na koniec animacji.
+    await next();
+    assert.equal(await page.locator('.answer-celebration').count(), 0);
+  }
+  assert.equal(await page.locator('.reward-card').getAttribute('data-reward'), 'master');
+  assert.equal(await page.locator('.reward-confetti-piece').count(), 64);
+  assert.equal(await page.locator('.reward-confetti').evaluate(el => getComputedStyle(el).pointerEvents), 'none');
+  const [record] = await savedRecords();
+  assert.equal(record.bestStreak, 10);
+  assert.equal(record.score, record.correct * 100 + record.bonus);
+  assert.equal(record.rewardId, 'master');
+  for (const width of [320, 390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 844 });
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `Wynik z nagrodą ${width}px`);
+    if (width === 390) {
+      await page.evaluate(() => window.scrollTo(0, 0));
+      const positions = await page.evaluate(() => ({ action: document.querySelector('.result-actions .primary-button').getBoundingClientRect().bottom, nav: document.querySelector('.sidebar nav').getBoundingClientRect().top }));
+      assert.ok(positions.action < positions.nav, `Przycisk kolejnej rundy jest widoczny nad dolną nawigacją: ${JSON.stringify(positions)}`);
+    }
+  }
+  await page.locator('#change-settings').click();
+  assert.equal(await page.locator('.reward-confetti-piece, .reward-reveal').count(), 0);
+  await page.clock.runFor(3000);
+  assert.equal(await page.locator('#hero-start').count(), 1);
+});
+
+test('Ograniczony ruch zachowuje nagrody, lecz wyłącza efekty; błędy zerują serię', async () => {
+  await page.locator('[data-mode="learn"]').click();
+  await page.locator('[data-count="10"]').click();
+  await freezeTime();
+  await page.locator('#start-quiz').click();
+  await page.clock.runFor(32);
+  for (let i = 0; i < 10; i++) {
+    if (i === 3) {
+      await selectWrong();
+      assert.match(await page.locator('#live-streak').innerText(), /Nowa szansa/);
+    } else await selectCorrect();
+    assert.equal(await page.locator('.answer-celebration, .answer-particle').count(), 0);
+    await next();
+  }
+  assert.equal(await page.locator('.reward-card').getAttribute('data-reward'), 'gold');
+  assert.equal(await page.locator('.reward-confetti-piece, .reward-reveal').count(), 0);
+  assert.equal(await page.locator('.reward-medal-svg').count(), 1);
+  assert.equal(await page.locator('.reward-medal').evaluate(el => getComputedStyle(el).animationName), 'none');
+  assert.equal((await savedRecords())[0].bestStreak, 6);
+});
+
+test('Mobile ma podpisaną nawigację u dołu, zegar przed odpowiedziami i czytelne cele dotykowe', async () => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.locator('#hero-start').click();
+  const layout = await page.evaluate(() => {
+    const timer = document.querySelector('.timer-row').getBoundingClientRect();
+    const answers = document.querySelector('.answers').getBoundingClientRect();
+    const nav = document.querySelector('.sidebar nav').getBoundingClientRect();
+    const button = document.querySelector('.answer');
+    const label = document.querySelector('.nav-item');
+    return { timerAbove: timer.bottom < answers.top, navBottom: nav.bottom, screen: innerHeight, buttonHeight: button.getBoundingClientRect().height, answerFont: parseFloat(getComputedStyle(button).fontSize), navFont: parseFloat(getComputedStyle(label).fontSize) };
+  });
+  assert.equal(layout.timerAbove, true);
+  assert.ok(Math.abs(layout.navBottom - layout.screen) < 2);
+  assert.ok(layout.buttonHeight >= 44);
+  assert.ok(layout.answerFont >= 13);
+  assert.ok(layout.navFont >= 10);
 });
