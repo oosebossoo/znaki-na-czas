@@ -1,0 +1,224 @@
+SVG WARNING ROAD SIGNS
+
+Downloaded: 2026-12-08.
+All graphics are official Polish road-sign designs originally from Wikimedia Commons.
+License metadata was checked for every file using the Commons imageinfo API.
+All 30 originals: Public domain. Individual authors are recorded below where available.
+For missing machine-readable authors, consult the linked page history.
+
+Delivery: w1-w19 and w22 downloaded directly from upload.wikimedia.org;
+remaining files obtained from the Wikimedia SVG collection in npm @road-signs/pl 0.1.2
+(https://www.npmjs.com/package/@road-signs/pl) after source download throttling.
+Package used as a delivery mirror only; it is not an application dependency.
+Technical modification: viewBox expanded by a 2% margin.
+Pictograms/colours unchanged; no bitmap images, fonts or external dependencies.
+
+w1.svg - A-1
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-1.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/b/b3/PL_road_sign_A-1.svg
+Delivery: Direct Wikimedia download
+
+w2.svg - A-2
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-2.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/6/6b/PL_road_sign_A-2.svg
+Delivery: Direct Wikimedia download
+
+w3.svg - A-3
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-3.svg
+Author: Akira & Amada44
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/f/ff/PL_road_sign_A-3.svg
+Delivery: Direct Wikimedia download
+
+w4.svg - A-4
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-4.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/2/29/PL_road_sign_A-4.svg
+Delivery: Direct Wikimedia download
+
+w5.svg - A-5
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-5.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/0/02/PL_road_sign_A-5.svg
+Delivery: Direct Wikimedia download
+
+w6.svg - A-6a
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-6a.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/e/e4/PL_road_sign_A-6a.svg
+Delivery: Direct Wikimedia download
+
+w7.svg - A-6b
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-6b.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/9/96/PL_road_sign_A-6b.svg
+Delivery: Direct Wikimedia download
+
+w8.svg - A-6c
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-6c.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/6/6e/PL_road_sign_A-6c.svg
+Delivery: Direct Wikimedia download
+
+w9.svg - A-6d
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-6d.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/6/6f/PL_road_sign_A-6d.svg
+Delivery: Direct Wikimedia download
+
+w10.svg - A-6e
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-6e.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/7/70/PL_road_sign_A-6e.svg
+Delivery: Direct Wikimedia download
+
+w11.svg - A-7
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-7.svg
+Author: MStankie
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/7/74/PL_road_sign_A-7.svg
+Delivery: Direct Wikimedia download
+
+w12.svg - A-8
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-8.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/6/6a/PL_road_sign_A-8.svg
+Delivery: Direct Wikimedia download
+
+w13.svg - A-9
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-9.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/e/e5/PL_road_sign_A-9.svg
+Delivery: Direct Wikimedia download
+
+w14.svg - A-10
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-10.svg
+Author: Paweł Grzywocz
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/d/d1/PL_road_sign_A-10.svg
+Delivery: Direct Wikimedia download
+
+w15.svg - A-11
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-11.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/b/b9/PL_road_sign_A-11.svg
+Delivery: Direct Wikimedia download
+
+w16.svg - A-11a
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-11a.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/9/98/PL_road_sign_A-11a.svg
+Delivery: Direct Wikimedia download
+
+w17.svg - A-12a
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-12a.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/f/fe/PL_road_sign_A-12a.svg
+Delivery: Direct Wikimedia download
+
+w18.svg - A-12b
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-12b.svg
+Author: Amada44
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/2/21/PL_road_sign_A-12b.svg
+Delivery: Direct Wikimedia download
+
+w19.svg - A-12c
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-12c.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/7/75/PL_road_sign_A-12c.svg
+Delivery: Direct Wikimedia download
+
+w20.svg - A-14
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-14.svg
+Author: Not specified in metadata; see page history
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/c/cd/PL_road_sign_A-14.svg
+Delivery: npm @road-signs/pl 0.1.2; assets/warning/a-14/PL_road_sign_A-14.svg
+
+w21.svg - A-15
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-15.svg
+Author: Paweł Grzywocz
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/e/eb/PL_road_sign_A-15.svg
+Delivery: npm @road-signs/pl 0.1.2; assets/warning/a-15/PL_road_sign_A-15.svg
+
+w22.svg - A-16
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-16.svg
+Author: Paweł Grzywocz
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/8/88/PL_road_sign_A-16.svg
+Delivery: Direct Wikimedia download
+
+w23.svg - A-17
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-17.svg
+Author: Paweł Grzywocz
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/6/6e/PL_road_sign_A-17.svg
+Delivery: npm @road-signs/pl 0.1.2; assets/warning/a-17/PL_road_sign_A-17.svg
+
+w24.svg - A-29
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-29.svg
+Author: Roman Tworkowski
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/f/f4/PL_road_sign_A-29.svg
+Delivery: npm @road-signs/pl 0.1.2; assets/warning/a-29/PL_road_sign_A-29.svg
+
+w25.svg - A-30
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-30.svg
+Author: Paweł Grzywocz
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/e/e5/PL_road_sign_A-30.svg
+Delivery: npm @road-signs/pl 0.1.2; assets/warning/a-30/PL_road_sign_A-30.svg
+
+w26.svg - A-20
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-20.svg
+Author: Paweł Grzywocz
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/d/de/PL_road_sign_A-20.svg
+Delivery: npm @road-signs/pl 0.1.2; assets/warning/a-20/PL_road_sign_A-20.svg
+
+w27.svg - A-21
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-21.svg
+Author: Paweł Grzywocz
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/d/dd/PL_road_sign_A-21.svg
+Delivery: npm @road-signs/pl 0.1.2; assets/warning/a-21/PL_road_sign_A-21.svg
+
+w28.svg - A-22
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-22.svg
+Author: Traced by Stannered
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/f/f3/PL_road_sign_A-22.svg
+Delivery: npm @road-signs/pl 0.1.2; assets/warning/a-22/PL_road_sign_A-22.svg
+
+w29.svg - A-23
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-23.svg
+Author: Traced by User:Stannered
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/c/c2/PL_road_sign_A-23.svg
+Delivery: npm @road-signs/pl 0.1.2; assets/warning/a-23/PL_road_sign_A-23.svg
+
+w30.svg - A-24
+Source page: https://commons.wikimedia.org/wiki/File:PL_road_sign_A-24.svg
+Author: Paweł Grzywocz
+License: Public domain
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/8/8e/PL_road_sign_A-24.svg
+Delivery: npm @road-signs/pl 0.1.2; assets/warning/a-24/PL_road_sign_A-24.svg

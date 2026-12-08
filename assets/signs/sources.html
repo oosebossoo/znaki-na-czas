@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Źródła grafik SVG — Znak na czas</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f7f8f5;color:#263321;font:15px/1.8 system-ui,sans-serif}main{max-width:980px;margin:50px auto;padding:0 24px}a{color:#476d29;text-underline-offset:3px}h1{font-size:30px;line-height:1.3;letter-spacing:-.7px;margin:24px 0 16px}p{color:#627056}details{background:#fff;border:1px solid #dfe6d7;border-radius:12px;padding:20px;margin:20px 0}summary{cursor:pointer;font-size:18px;font-weight:650}pre{font:12px/1.9 system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;color:#53634a;border-top:1px solid #e6ecdf;padding-top:18px}.back{font-size:13px}.note{font-size:13px}a:focus-visible,summary:focus-visible{outline:3px solid #8eaf62;outline-offset:4px}
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="../../index.html">← Wróć do quizu</a>
+    <h1>Źródła grafik SVG</h1>
+    <p>Zestaw 60 znaków wybrano na podstawie zdjęcia <a href="../../znaki.jpg">znaki.jpg</a>. Grafiki wektorowe pochodzą z Wikimedia Commons; część dostarczono przez pakiet <a href="https://www.npmjs.com/package/@road-signs/pl/v/0.1.2">@road-signs/pl 0.1.2</a>. Wszystkie pliki SVG są zapisane lokalnie.</p>
+    <p class="note">Poniżej podano źródła, autorstwo, licencje i wprowadzone zmiany dla poszczególnych grafik. Grafiki oznaczone CC BY-SA 2.5 są udostępniane na warunkach <a href="https://creativecommons.org/licenses/by-sa/2.5/">Creative Commons Uznanie autorstwa — Na tych samych warunkach 2.5</a>. Pozostałe oznaczono jako domenę publiczną zgodnie z opisem na stronie źródłowej.</p>
+    <details open><summary>Znaki ostrzegawcze — 30 grafik</summary><pre data-source="SOURCES-warning.txt">Wczytuję informacje…</pre></details>
+    <details open><summary>Znaki zakazu — 15 grafik</summary><pre data-source="SOURCES-prohibition.txt">Wczytuję informacje…</pre></details>
+    <details open><summary>Znaki nakazu — 15 grafik</summary><pre data-source="SOURCES-mandatory.txt">Wczytuję informacje…</pre></details>
+    <noscript><p>Pełne informacje: <a href="SOURCES-warning.txt">znaki ostrzegawcze</a>, <a href="SOURCES-prohibition.txt">znaki zakazu</a>, <a href="SOURCES-mandatory.txt">znaki nakazu</a>.</p></noscript>
+  </main>
+  <script>
+    document.querySelectorAll('[data-source]').forEach(async target => {
+      try {
+        const response = await fetch(target.dataset.source);
+        if (!response.ok) throw new Error('Nie udało się wczytać informacji');
+        const text = await response.text();
+        target.replaceChildren();
+        for (const part of text.split(/(https?:\/\/[^\s<>]+)/g)) {
+          if (/^https?:\/\//.test(part)) {
+            const link = document.createElement('a');
+            link.href = part;
+            link.textContent = part;
+            target.append(link);
+          } else target.append(document.createTextNode(part));
+        }
+      } catch {
+        target.textContent = 'Nie udało się wczytać informacji. ';
+        const link = document.createElement('a');
+        link.href = target.dataset.source;
+        link.textContent = 'Otwórz plik źródeł';
+        target.append(link);
+      }
+    });
+  </script>
+</body>
+</html>

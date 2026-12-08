@@ -1,0 +1,155 @@
+MANDATORY ROAD SIGN VECTOR ASSETS
+Original artwork: Wikimedia Commons (individual source and license below).
+Distribution mirror used for m4-m15: @road-signs/pl 0.1.2 by Karl Norling.
+Package: https://www.npmjs.com/package/@road-signs/pl/v/0.1.2
+Repository: https://github.com/karlnorling/road-signs
+Mirror package code is MIT; original artwork retains the individual licenses below.
+For CC BY-SA assets: https://creativecommons.org/licenses/by-sa/2.5/
+Downloaded: 2026-12-08
+
+m1.svg = C-1
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-1.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/3/37/PL_road_sign_C-1.svg
+Author(s) credited by Commons: odder
+License: CC BY-SA 2.5
+License URL: https://creativecommons.org/licenses/by-sa/2.5
+Credit: own work, based on another road sign image by Szczepan1990 (arrow)
+Changes: None; original SVG downloaded directly from Wikimedia Commons.
+
+m2.svg = C-2
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-2.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/7/73/PL_road_sign_C-2.svg
+Author(s) credited by Commons: Paweł Grzywocz
+License: Public domain
+License URL: Public domain: see Source for the stated dedication or official-work rationale.
+Credit: Own work
+Changes: None; original SVG downloaded directly from Wikimedia Commons.
+
+m3.svg = C-3
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-3.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/5/5f/PL_road_sign_C-3.svg
+Author(s) credited by Commons: odder
+License: CC BY-SA 2.5
+License URL: https://creativecommons.org/licenses/by-sa/2.5
+Credit: own work, based on another road sign image by Szczepan1990 (arrow)
+Changes: None; original SVG downloaded directly from Wikimedia Commons.
+
+m4.svg = C-4
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-4.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/b/bc/PL_road_sign_C-4.svg
+Author(s) credited by Commons: Paweł Grzywocz
+License: Public domain
+License URL: Public domain: see Source for the stated dedication or official-work rationale.
+Credit: Own work
+Mirror SVG asset: assets/mandatory/c-4/PL_road_sign_C-4.svg
+Changes: SVG optimization supplied by @road-signs/pl; original graphical content unchanged.
+
+m5.svg = C-5
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-5.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/4/4b/PL_road_sign_C-5.svg
+Author(s) credited by Commons: odder
+License: CC BY-SA 2.5
+License URL: https://creativecommons.org/licenses/by-sa/2.5
+Credit: own work, based on another road sign image by Szczepan1990 (arrow)
+Mirror SVG asset: assets/mandatory/c-5/PL_road_sign_C-5.svg
+Changes: SVG optimization supplied by @road-signs/pl; original graphical content unchanged.
+
+m6.svg = C-6
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-6.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/5/58/PL_road_sign_C-6.svg
+Author(s) credited by Commons: odder
+License: CC BY-SA 2.5
+License URL: https://creativecommons.org/licenses/by-sa/2.5
+Credit: own work, based on another road sign image by Szczepan1990 (arrow)
+Mirror SVG asset: assets/mandatory/c-6/PL_road_sign_C-6.svg
+Changes: SVG optimization supplied by @road-signs/pl; original graphical content unchanged.
+
+m7.svg = C-7
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-7.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/4/47/PL_road_sign_C-7.svg
+Author(s) credited by Commons: Patrol110
+License: CC BY-SA 2.5
+License URL: https://creativecommons.org/licenses/by-sa/2.5
+Credit: own work, based on similar road sign image by odder
+Mirror SVG asset: assets/mandatory/c-7/PL_road_sign_C-7.svg
+Changes: SVG optimization supplied by @road-signs/pl; original graphical content unchanged.
+
+m8.svg = C-8
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-8.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/3/3b/PL_road_sign_C-8.svg
+Author(s) credited by Commons: Paweł Grzywocz
+License: Public domain
+License URL: Public domain: see Source for the stated dedication or official-work rationale.
+Credit: Own work
+Mirror SVG asset: assets/mandatory/c-8/PL_road_sign_C-8.svg
+Changes: SVG optimization supplied by @road-signs/pl; original graphical content unchanged.
+
+m9.svg = C-9
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-9.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/c/cb/PL_road_sign_C-9.svg
+Author(s) credited by Commons: odder
+License: CC BY-SA 2.5
+License URL: https://creativecommons.org/licenses/by-sa/2.5
+Credit: own work, based on another road sign image by Szczepan1990 (arrow)
+Mirror SVG asset: assets/mandatory/c-9/PL_road_sign_C-9.svg
+Changes: SVG optimization supplied by @road-signs/pl; original graphical content unchanged.
+
+m10.svg = C-10
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-10.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/0/02/PL_road_sign_C-10.svg
+Author(s) credited by Commons: odder
+License: CC BY-SA 2.5
+License URL: https://creativecommons.org/licenses/by-sa/2.5
+Credit: own work, based on another road sign image by Szczepan1990 (arrow)
+Mirror SVG asset: assets/mandatory/c-10/PL_road_sign_C-10.svg
+Changes: SVG optimization supplied by @road-signs/pl; original graphical content unchanged.
+
+m11.svg = C-12
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-12.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/4/4e/PL_road_sign_C-12.svg
+Author(s) credited by Commons: Paweł Grzywocz
+License: Public domain
+License URL: Public domain: see Source for the stated dedication or official-work rationale.
+Credit: Own work
+Mirror SVG asset: assets/mandatory/c-12/PL_road_sign_C-12.svg
+Changes: SVG optimization supplied by @road-signs/pl; original graphical content unchanged.
+
+m12.svg = C-13
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-13.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/3/30/PL_road_sign_C-13.svg
+Author(s) credited by Commons:
+License: Public domain
+License URL: Public domain: see Source for the stated dedication or official-work rationale.
+Credit:
+Mirror SVG asset: assets/mandatory/c-13/Znak_C-13.svg
+Changes: SVG optimization supplied by @road-signs/pl; original graphical content unchanged.
+
+m13.svg = C-13a
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-13a.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/1/14/PL_road_sign_C-13a.svg
+Author(s) credited by Commons:
+License: Public domain
+License URL: Public domain: see Source for the stated dedication or official-work rationale.
+Credit:
+Mirror SVG asset: assets/mandatory/c-13a/Znak_C-13a.svg
+Changes: SVG optimization supplied by @road-signs/pl; original graphical content unchanged.
+
+m14.svg = C-16
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-16a.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/c/c2/PL_road_sign_C-16a.svg
+Author(s) credited by Commons: Paweł Grzywocz
+License: Public domain
+License URL: Public domain: see Source for the stated dedication or official-work rationale.
+Credit: Own work
+Mirror SVG asset: assets/mandatory/c-16a/PL_road_sign_C-16a.svg
+Changes: Derived C-16 from C-16a: retained original white pedestrian paths; removed red/white diagonal cancellation stripe and restored full blue circle. viewBox 0 0 802 802. No supplementary plate.
+
+m15.svg = C-16a
+Source: https://commons.wikimedia.org/wiki/File:PL_road_sign_C-16a.svg
+Original SVG: https://upload.wikimedia.org/wikipedia/commons/c/c2/PL_road_sign_C-16a.svg
+Author(s) credited by Commons: Paweł Grzywocz
+License: Public domain
+License URL: Public domain: see Source for the stated dedication or official-work rationale.
+Credit: Own work
+Mirror SVG asset: assets/mandatory/c-16a/PL_road_sign_C-16a.svg
+Changes: SVG optimization supplied by @road-signs/pl; original graphical content unchanged.

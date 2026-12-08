@@ -1,0 +1,130 @@
+ZNAKI ZAKAZU — GRAFIKI WEKTOROWE SVG
+
+Grafiki pochodzą z Wikimedia Commons, public domain według metadanych poszczególnych plików.
+Część plików dostarczono przez pakiet npm @road-signs/pl 0.1.2 (mirror SVG Wikimedia):
+https://www.npmjs.com/package/@road-signs/pl/v/0.1.2
+https://github.com/karlnorling/road-signs
+Pakiet nie jest zależnością aplikacji; SVG znajdują się lokalnie w assets/signs.
+Nie dodawano podpisów ani bitmap. W pobranych bezpośrednio plikach uzupełniono viewBox.
+P15 to prosta wektorowa adaptacja B-36 do standardowego B-35: pojedynczy czerwony pas zamiast krzyża,
+bez napisów godzinowych wariantu B-35c występującego w pakiecie npm.
+
+p1.svg — B-1
+Dostarczenie: bezpośrednio Wikimedia Commons
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-1.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/a/af/PL_road_sign_B-1.svg
+Licencja: Public domain
+Autor oryginału: MStankie
+Opis licencji: This image is in the public domain according to Article 4, case 2 of the Polish Copyright Law Act of February 4, 1994 (Dz. U. z 2022 r. poz. 2509 with later changes) "normative acts and drafts thereof as well as official documents, materials, signs and symbols are not subject to copyrights". Hence it is assumed that this image has been released into public domain. However in some instances the use of this image in Poland might be regulated by other laws.
+
+p2.svg — B-2
+Dostarczenie: bezpośrednio Wikimedia Commons
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-2.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/1/10/PL_road_sign_B-2.svg
+Licencja: Public domain
+Autor oryginału: Nie podano w metadanych Wikimedia Commons.
+Opis licencji:
+
+p3.svg — B-9
+Dostarczenie: Wikimedia Commons, dostarczenie przez @road-signs/pl 0.1.2
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-9.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/8/89/PL_road_sign_B-9.svg
+Licencja: Public domain
+Autor oryginału: Nie podano w metadanych Wikimedia Commons.
+Opis licencji:
+
+p4.svg — B-41
+Dostarczenie: Wikimedia Commons, dostarczenie przez @road-signs/pl 0.1.2
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-41.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/2/2d/PL_road_sign_B-41.svg
+Licencja: Public domain
+Autor oryginału: Szczepan dyskusja Mail 18:29, 31 December 2006 (UTC)
+Opis licencji: Public domainPublic domainfalsefalse This work has been released into the public domain by its author, Szczepan1990. This applies worldwide. In some countries this may not be legally possible; if so: Szczepan1990 grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+
+p5.svg — B-20
+Dostarczenie: Wikimedia Commons, dostarczenie przez @road-signs/pl 0.1.2
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-20.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/7/77/PL_road_sign_B-20.svg
+Licencja: Public domain
+Autor oryginału: Krzysztof Blachnicki
+Opis licencji: This image is in the public domain according to Article 4, case 2 of the Polish Copyright Law Act of February 4, 1994 (Dz. U. z 2022 r. poz. 2509 with later changes) "normative acts and drafts thereof as well as official documents, materials, signs and symbols are not subject to copyrights". Hence it is assumed that this image has been released into public domain. However in some instances the use of this image in Poland might be regulated by other laws.
+
+p6.svg — B-21
+Dostarczenie: Wikimedia Commons, dostarczenie przez @road-signs/pl 0.1.2
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-21.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/7/79/PL_road_sign_B-21.svg
+Licencja: Public domain
+Autor oryginału: Szczepan dyskusja Mail 18:29, 31 December 2006 (UTC)
+Opis licencji: Public domainPublic domainfalsefalse This work has been released into the public domain by its author, Szczepan1990. This applies worldwide. In some countries this may not be legally possible; if so: Szczepan1990 grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+
+p7.svg — B-22
+Dostarczenie: Wikimedia Commons, dostarczenie przez @road-signs/pl 0.1.2
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-22.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/f/fc/PL_road_sign_B-22.svg
+Licencja: Public domain
+Autor oryginału: Szczepan dyskusja Mail 18:29, 31 December 2006 (UTC)
+Opis licencji: Public domainPublic domainfalsefalse This work has been released into the public domain by its author, Szczepan1990. This applies worldwide. In some countries this may not be legally possible; if so: Szczepan1990 grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+
+p8.svg — B-23
+Dostarczenie: Wikimedia Commons, dostarczenie przez @road-signs/pl 0.1.2
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-23.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/9/99/PL_road_sign_B-23.svg
+Licencja: Public domain
+Autor oryginału: Szczepan dyskusja Mail 18:29, 31 December 2006 (UTC)
+Opis licencji: Public domainPublic domainfalsefalse This work has been released into the public domain by its author, Szczepan1990. This applies worldwide. In some countries this may not be legally possible; if so: Szczepan1990 grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+
+p9.svg — B-24
+Dostarczenie: Wikimedia Commons, dostarczenie przez @road-signs/pl 0.1.2
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-24.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/6/6e/PL_road_sign_B-24.svg
+Licencja: Public domain
+Autor oryginału: Szczepan dyskusja Mail 18:29, 31 December 2006 (UTC)
+Opis licencji: Public domainPublic domainfalsefalse This work has been released into the public domain by its author, Szczepan1990. This applies worldwide. In some countries this may not be legally possible; if so: Szczepan1990 grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+
+p10.svg — B-42
+Dostarczenie: Wikimedia Commons, dostarczenie przez @road-signs/pl 0.1.2
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-42.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/2/2a/PL_road_sign_B-42.svg
+Licencja: Public domain
+Autor oryginału: Szczepan dyskusja Mail 18:29, 31 December 2006 (UTC)
+Opis licencji: Public domainPublic domainfalsefalse This work has been released into the public domain by its author, Szczepan1990. This applies worldwide. In some countries this may not be legally possible; if so: Szczepan1990 grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+
+p11.svg — B-36
+Dostarczenie: Wikimedia Commons, dostarczenie przez @road-signs/pl 0.1.2
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-36.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/3/38/PL_road_sign_B-36.svg
+Licencja: Public domain
+Autor oryginału: Szczepan dyskusja Mail 18:29, 31 December 2006 (UTC)
+Opis licencji: Public domainPublic domainfalsefalse This work has been released into the public domain by its author, Szczepan1990. This applies worldwide. In some countries this may not be legally possible; if so: Szczepan1990 grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+
+p12.svg — B-31
+Dostarczenie: Wikimedia Commons, dostarczenie przez @road-signs/pl 0.1.2
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-31.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/7/7c/PL_road_sign_B-31.svg
+Licencja: Public domain
+Autor oryginału: Szczepan dyskusja Mail 18:29, 31 December 2006 (UTC)
+Opis licencji: Public domainPublic domainfalsefalse This work has been released into the public domain by its author, Szczepan1990. This applies worldwide. In some countries this may not be legally possible; if so: Szczepan1990 grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+
+p13.svg — B-33-50
+Dostarczenie: bezpośrednio Wikimedia Commons
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-33-50.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/5/52/PL_road_sign_B-33-50.svg
+Licencja: Public domain
+Autor oryginału: Miko101
+Opis licencji: Public domainPublic domainfalsefalse I, the copyright holder of this work, release this work into the public domain. This applies worldwide.In some countries this may not be legally possible; if so:I grant anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+
+p14.svg — B-34-50
+Dostarczenie: Wikimedia Commons, dostarczenie przez @road-signs/pl 0.1.2
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-34-50.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/e/ea/PL_road_sign_B-34-50.svg
+Licencja: Public domain
+Autor oryginału: Szczepan dyskusja Mail 18:29, 31 December 2006 (UTC)
+Opis licencji: Public domainPublic domainfalsefalse This work has been released into the public domain by its author, Szczepan1990. This applies worldwide. In some countries this may not be legally possible; if so: Szczepan1990 grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+
+p15.svg — B-35
+Dostarczenie: Lokalna adaptacja geometrii B-36 (Public domain) do standardowego B-35. Wzór B-35: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-35.svg
+Źródło: https://commons.wikimedia.org/wiki/File:PL_road_sign_B-35.svg
+Plik oryginalny: https://upload.wikimedia.org/wikipedia/commons/c/c2/PL_road_sign_B-35.svg
+Licencja: Public domain
+Autor oryginału: Szczepan dyskusja Mail 18:29, 31 December 2006 (UTC)
+Opis licencji: Public domainPublic domainfalsefalse This work has been released into the public domain by its author, Szczepan1990. This applies worldwide. In some countries this may not be legally possible; if so: Szczepan1990 grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
