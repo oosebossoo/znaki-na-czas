@@ -87,3 +87,26 @@ Dokumentacja:
 https://support.google.com/analytics/answer/12270356?hl=pl
 https://developers.google.com/tag-platform/security/concepts/consent-mode
 https://developers.google.com/analytics/devguides/collection/ga4/views
+
+WIDOCZNOŚĆ W GOOGLE — SEARCH CONSOLE
+Strona zawiera opis i nagłówek w początkowym HTML, tytuł z nazwą „Znak na czas”,
+kanoniczny adres, podstawowe dane strukturalne oraz mapę witryny sitemap.xml.
+
+1. Otwórz https://search.google.com/search-console/ i dodaj usługę „Prefiks adresu URL”.
+2. Wpisz dokładnie https://oosebossoo.github.io/znaki-na-czas/.
+3. Wybierz weryfikację „Tag HTML”. Wklej dostarczony przez Google element
+   meta name="google-site-verification" do head w index.html i opublikuj zmianę.
+   Token otrzymuje się z własnego konta; nie zastępuje go identyfikator Analytics G-….
+4. Po udanej weryfikacji zgłoś mapę witryny:
+   https://oosebossoo.github.io/znaki-na-czas/sitemap.xml
+5. W „Sprawdzanie adresu URL” sprawdź stronę główną i wybierz „Poproś o zindeksowanie”.
+
+robots.txt musi znajdować się w katalogu głównym hosta, czyli pod
+https://oosebossoo.github.io/robots.txt, a nie w podfolderze projektu.
+Brak robots.txt z odpowiedzią 404 sam w sobie nie blokuje Google.
+Dodanie mapy witryny i prośba o indeksowanie nie gwarantują pozycji ani terminu
+pojawienia się w wynikach. Stan indeksowania sprawdzaj w Search Console.
+Przy zmianie domeny aktualizuj canonical, og:url, dane strukturalne i sitemap.xml.
+
+https://support.google.com/webmasters/answer/9008080?hl=pl
+https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl
