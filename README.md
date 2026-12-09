@@ -52,3 +52,38 @@ TESTY
 Testy używają Playwright i Microsoft Edge na Windows.
 Na innych systemach zainstaluj Chromium poleceniem:
   npx playwright install chromium
+
+GOOGLE ANALYTICS 4 — STATYSTYKI ODWIEDZIN
+1. Utwórz bezpłatną usługę Google Analytics 4 na https://analytics.google.com/.
+2. Dodaj strumień danych „Sieć” dla https://oosebossoo.github.io/znaki-na-czas/.
+3. Skopiuj identyfikator pomiaru G-… z Administracja → Strumienie danych.
+4. W analytics-config.js ustaw measurementId na ten identyfikator.
+   Dodaj do allowedHosts dokładny host, jeśli używasz własnej domeny.
+   Identyfikator G-… jest publicznym identyfikatorem tagu, a nie hasłem/API secret.
+5. Zalecane: wyłącz Pomiar zaawansowany w strumieniu, jeśli chcesz zbierać
+   tylko odsłony i zdarzenia opisane poniżej, zamiast dodatkowych zdarzeń Google.
+6. Opublikuj zmianę na GitHub Pages. Otwórz stronę i wybierz zgodę na statystyki.
+   Zweryfikuj dane w Google Analytics → Raporty → Czas rzeczywisty.
+   Statystyki mogą pojawić się z opóźnieniem; blokery reklam mogą blokować tag.
+
+Do chwili ustawienia prawidłowego G-… pomiar jest wyłączony i nie ma bannera.
+Pomiar działa wyłącznie na hostach wymienionych w allowedHosts; lokalne testy
+i podglądy nie zasilają produkcyjnych statystyk.
+Google Analytics jest ładowane dopiero po dobrowolnej zgodzie (basic consent mode).
+Odmowa nie ogranicza quizu. W stopce można ponownie otworzyć wybór zgody.
+Wybór jest pamiętany maksymalnie 180 dni, pliki cookie mają ważność 30 dni.
+
+Zdarzenia:
+- page_view — raz na otwarcie dokumentu, po zgodzie; pytania i zakładki
+  aplikacji nie generują dodatkowych odsłon.
+- quiz_start / quiz_complete — tryb, kategoria, liczba pytań i powtórka.
+Nie przekazujemy odpowiedzi, wyników punktowych ani lokalnej historii.
+Zdarzenia sprzed zgody są pomijane, bez odtwarzania ich po jej udzieleniu.
+Raporty obejmują osoby, które zgodziły się na pomiar, a nie wszystkie wejścia.
+Liczba odsłon, sesji i użytkowników w GA4 to różne metryki.
+Tekst dla odwiedzających: privacy.html.
+
+Dokumentacja:
+https://support.google.com/analytics/answer/12270356?hl=pl
+https://developers.google.com/tag-platform/security/concepts/consent-mode
+https://developers.google.com/analytics/devguides/collection/ga4/views

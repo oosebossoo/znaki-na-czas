@@ -1,0 +1,22 @@
+.analytics-banner[hidden], #analytics-settings[hidden] { display: none !important; }
+.analytics-banner { margin: 24px 48px 0; padding: 21px 24px; border: 1px solid #dce5d2; border-radius: 17px; background: #fffdf8; color: #324c39; box-shadow: 0 4px 18px #29442d08; }
+.analytics-banner h2 { font-size: 17px; margin: 0 0 8px; letter-spacing: -.3px; }
+.analytics-banner p { font-size: 12px; line-height: 1.8; max-width: 760px; color: #62735d; }
+.analytics-banner a { color: #3b6546; text-decoration: underline; text-underline-offset: 3px; }
+.analytics-consent-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 15px 0 9px; }
+.analytics-consent-actions button { min-width: 180px; min-height: 45px; border: 1px solid #b8caaa; border-radius: 10px; padding: 10px 15px; background: #fff; color: #395b37; font-weight: 600; font-size: 12px; }
+.analytics-consent-actions button:hover { background: #eef4e6; }
+.analytics-banner #analytics-consent-status { font-size: 11px; color: #6b7b62; }
+.analytics-banner:focus-visible { outline: 3px solid #377854; outline-offset: 3px; }
+.analytics-footer { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 0 48px 25px; color: #64795b; font-size: 11px; line-height: 1.8; }
+.analytics-footer a { color: #496644; text-decoration: underline; text-underline-offset: 3px; }
+.analytics-footer button:disabled { opacity: .5; cursor: default; }
+.analytics-consent-actions button:focus-visible { outline: 3px solid #377854; outline-offset: 3px; }
+@media(max-width:1190px) { .analytics-banner { margin-left: 30px; margin-right: 30px; } .analytics-footer { padding-left: 30px; padding-right: 30px; } }
+@media(max-width:720px) {
+  .analytics-banner { margin: 16px 21px 0; padding: 18px; }
+  .analytics-footer { padding: 0 21px 22px; gap: 4px 15px; }
+  .analytics-consent-actions { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .analytics-consent-actions button { min-width: 0; min-height: 48px; font-size: 11px; padding: 10px; }
+  #analytics-settings { min-height: 44px; }
+}

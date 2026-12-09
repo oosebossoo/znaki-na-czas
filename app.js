@@ -101,6 +101,7 @@
   }
 
   function setNavigation(view) {
+    window.QuizAnalytics?.setView(view);
     document.body.classList.toggle('in-quiz', view === 'quiz');
     document.body.classList.toggle('in-results', view === 'results');
     const sourceButton = document.querySelector('#source-link');
@@ -171,6 +172,7 @@
     const selected = shuffle(pool).slice(0, retrySigns ? pool.length : Math.min(config.count, pool.length));
     session = { questions: selected.map(sign => ({ sign, options: shuffle([sign, ...shuffle(signs.filter(s => s.category === sign.category && s.id !== sign.id)).slice(0, 3)]) })), index: 0, answers: [], score: 0, correct: 0, streak: 0, bestStreak: 0, mode: config.mode, category: config.category, retry: Boolean(retrySigns), finished: false, startedAt: 0 };
     setNavigation('quiz');
+    window.QuizAnalytics?.trackQuiz('quiz_start', session);
     renderQuestion(true);
   }
 
@@ -285,6 +287,7 @@
     const totalMs = s.answers.reduce((sum, a) => sum + a.elapsed, 0);
     const result = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), score: s.score, correct: s.correct, total, mode: s.mode, category: s.category, retry: s.retry, completedAt: Date.now(), averageMs: totalMs / total, totalMs, bonus: s.answers.reduce((sum, a) => sum + a.bonus, 0), bestStreak: s.bestStreak, answers: s.answers.map(a => ({ ...a })) };
     result.rewardId = rewards.getReward(result).id;
+    window.QuizAnalytics?.trackQuiz('quiz_complete', result);
     records.unshift(result);
     records = records.slice(0, 100);
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(records)); }
