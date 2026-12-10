@@ -31,8 +31,38 @@ test('Nazwa i opis quizu są dostępne w HTML bez JavaScriptu i bez zgody na Ana
     assert.match(content, /30 ostrzegawczych, 15 zakazu i 15 nakazu/);
     assert.match(content, /bez zakładania konta/);
     assert.equal(await page.locator('#analytics-banner').isVisible(), false);
+    assert.equal(await page.locator('#learning-guide').isVisible(), true);
     assert.ok((await page.locator('meta[name="description"]').getAttribute('content')).includes('darmowy quiz'));
     assert.equal(await page.locator('meta[name="robots"][content*="noindex"]').count(), 0);
+  } finally { await page.close(); }
+});
+
+test('Poradnik pozostaje na stronie głównej po zmianie ustawień i powrocie z quizu', async () => {
+  const page = await browser.newPage({ reducedMotion: 'reduce', viewport: { width: 1440, height: 900 } });
+  try {
+    await page.goto(baseUrl);
+    await page.locator('#start-quiz').waitFor();
+    const original = await page.locator('#learning-guide').textContent();
+    await page.locator('[data-mode="learn"]').click();
+    await page.locator('[data-count="10"]').click();
+    assert.equal(await page.locator('#learning-guide').count(), 1);
+    assert.equal(await page.locator('#learning-guide').textContent(), original);
+    assert.ok(await page.locator('#learning-guide').evaluate(el => el.previousElementSibling.contains(document.querySelector('#start-quiz'))), 'Poradnik znajduje się pod ustawieniami quizu');
+    for (const width of [320, 390, 768, 1440]) {
+      await page.setViewportSize({ width, height: 844 });
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `Poradnik ${width}px`);
+    }
+    await page.locator('[data-view="library"]').click();
+    assert.equal(await page.locator('#learning-guide').count(), 0);
+    await page.locator('[data-view="home"]').click();
+    assert.equal(await page.locator('#learning-guide').textContent(), original);
+    await page.locator('#start-quiz').click();
+    assert.equal(await page.locator('#learning-guide').count(), 0, 'Tekst poradnika nie zajmuje miejsca podczas rundy');
+    assert.equal(await page.locator('.answer').count(), 4);
+    page.once('dialog', dialog => dialog.accept());
+    await page.locator('#quit-quiz').click();
+    assert.equal(await page.locator('#learning-guide').count(), 1);
+    assert.equal(await page.locator('#learning-guide').textContent(), original);
   } finally { await page.close(); }
 });
 

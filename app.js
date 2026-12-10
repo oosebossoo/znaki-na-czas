@@ -31,6 +31,7 @@
   const icon = name => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[name] || ICONS.info}</svg>`;
   const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
   const main = document.querySelector('#main');
+  const learningGuide = document.querySelector('#learning-guide');
   const cats = window.SIGN_CATEGORIES;
   const signs = window.SIGNS;
   const rewards = window.QuizRewards;
@@ -96,7 +97,9 @@
 
   function mount(html, focus = false) {
     rewards.cleanup();
+    learningGuide?.remove();
     main.innerHTML = `<div class="view-enter">${html}</div>`;
+    if (currentView === 'home' && learningGuide) main.append(learningGuide);
     if (focus) { main.focus({ preventScroll: true }); window.scrollTo({ top: 0, behavior: 'instant' }); }
   }
 
